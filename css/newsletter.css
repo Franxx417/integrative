@@ -1,0 +1,39 @@
+.nl-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 400px;
+}
+
+.nl-form input[type="email"] {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.nl-form input[type="email"]:focus {
+  outline: none;
+  border-color: var(--primary-color, #007bff);
+}
+
+.nl-success {
+  text-align: center;
+  color: #28a745;
+  padding: 1rem;
+  background: rgba(40, 167, 69, 0.1);
+  border-radius: 8px;
+}
+
+/* Footer hover effects */
+.social-hover {
+  transform: translateY(-3px);
+  transition: transform 0.3s ease;
+}
+
+.link-hover {
+  color: var(--primary-color, #007bff) !important;
+  padding-left: 0.5rem;
+  transition: all 0.3s ease;
+}
